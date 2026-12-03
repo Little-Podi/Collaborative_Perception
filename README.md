@@ -52,11 +52,11 @@ Note: {Related} denotes that it is not a pure collaborative perception paper but
 - **CollaMamba** (CollaMamba: Efficient Collaborative Perception with Cross-Agent Spatial-Temporal State Space Model) [[paper](https://arxiv.org/abs/2409.07714)] [~~code~~]
 - **CoLMDriver** (CoLMDriver: LLM-Based Negotiation Benefits Cooperative Autonomous Driving) [[paper](https://arxiv.org/abs/2503.08683)] [[code](https://github.com/cxliu0314/CoLMDriver)]
 - **CoMamba** (CoMamba: Real-Time Cooperative Perception Unlocked with State Space Models) [[paper](https://arxiv.org/abs/2409.10699)] [~~code~~]
+- {Related} **CoopDistill** (CoopDistill: Equilibrium-Guided Multi-Agent Policy Distillation for Cooperative Driving) [[paper](https://arxiv.org/abs/2611.21069)] [[code](https://github.com/FanGShiYuu/CoopDistill)]
 - **CoPLOT** (Beyond BEV: Optimizing Point-Level Tokens for Collaborative Perception) [[paper](https://arxiv.org/abs/2508.19638)] [[code](https://github.com/CheeryLeeyy/CoPLOT)]
 - **CP-Guard+** (CP-Guard+: A New Paradigm for Malicious Agent Detection and Defense in Collaborative Perception) [[paper&review](https://openreview.net/forum?id=9MNzHTSDgh)] [~~code~~]
 - **CTCE** (Leveraging Temporal Contexts to Enhance Vehicle-Infrastructure Cooperative Perception) [[paper](https://arxiv.org/abs/2408.10531)] [~~code~~]
 - {Related} **CtrlWAM** (CtrlWAM: Controllable World Action Models with Aligned Intent and Foresight) [[paper](https://arxiv.org/abs/2610.00859)] [~~code~~]
-- **Debrief** (Talking Vehicles: Cooperative Driving via Natural Language) [[paper&review](https://openreview.net/forum?id=VYlfoA8I6A)] [~~code~~]
 - **DeepFleet** (DeepFleet: Multi-Agent Foundation Models for Mobile Robots) [[paper](https://arxiv.org/abs/2508.08574)] [~~code~~]
 - **DiffCP** (DiffCP: Ultra-Low Bit Collaborative Perception via Diffusion Model) [[paper](https://arxiv.org/abs/2409.19592)] [~~code~~]
 - **EgoRefine** (EgoRefine: Ego-Referenced Predictive Alignment and Trajectory-Conditioned Reliability-Aware Fusion for Asynchronous Collaborative Perception) [[paper](https://arxiv.org/abs/2610.00319)] [[code](https://github.com/godk0509/EgoRefine)]
@@ -93,12 +93,12 @@ Note: {Related} denotes that it is not a pure collaborative perception paper but
 - **RiskMM** (Risk Map As Middleware: Towards Interpretable Cooperative End-to-End Autonomous Driving for Risk-Aware Planning) [[paper](https://arxiv.org/abs/2508.07686)] [~~code~~]
 - **RoCo-Sim** (RoCo-Sim: Enhancing Roadside Collaborative Perception through Foreground Simulation) [[paper](https://arxiv.org/abs/2503.10410)] [[code](https://github.com/duyuwen-duen/RoCo-Sim)]
 - **SafeCoop** (SafeCoop: Unravelling Full Stack Safety in Agentic Collaborative Driving) [[paper](https://arxiv.org/abs/2510.18123)] [[code](https://github.com/taco-group/SafeCoop)]
+- **Selective CP** (Selective Cooperative Perception via Blind Spot Reasoning and Agentic Dialogue with Vision-Language Models) [[paper](https://arxiv.org/abs/2611.10819)] [~~code~~]
 - **ShareVerse** (ShareVerse: Multi-Agent Consistent Video Generation for Shared World Modeling) [[paper](https://arxiv.org/abs/2603.02697)] [~~code~~]
 - **SiCP** (SiCP: Simultaneous Individual and Cooperative Perception for 3D Object Detection in Connected and Automated Vehicles) [[paper](https://arxiv.org/abs/2312.04822)] [[code](https://github.com/DarrenQu/SiCP)]
 - **Sparse2comm** (Sparse2comm: Towards Robust Cooperative 3D Object Detection) [[paper](https://arxiv.org/abs/2610.08573)] [[code](https://github.com/yanglei18/Sparse2comm)]
 - **SparseAlign** (SparseAlign: A Fully Sparse Framework for Cooperative Object Detection) [[paper](https://arxiv.org/abs/2503.12982)] [~~code~~]
 - **SVA** (SV2V-RSim: A Comprehensive Benchmark for Self-Selective V2V Cooperative Perception with Near-Realistic Data) [[paper](https://arxiv.org/abs/2609.32863)] [~~code~~]
-- **Talking Vehicles** (Towards Natural Language Communication for Cooperative Autonomous Driving via Self-Play) [[paper](https://arxiv.org/abs/2505.18334)] [[code](https://github.com/cuijiaxun/talking-vehicles)]
 - **TOCOM-V2I** (Task-Oriented Communication for Vehicle-to-Infrastructure Cooperative Perception) [[paper](https://arxiv.org/abs/2407.20748)] [~~code~~]
 - {Related} **TYP** (Transfer Your Perspective: Controllable 3D Generation from Any Viewpoint in a Driving Scene) [[paper](https://arxiv.org/abs/2502.06682)] [~~code~~]
 - **UniMM-V2X** (UniMM-V2X: MoE-Enhanced Multi-Level Fusion for End-to-End Cooperative Autonomous Driving) [[paper](https://arxiv.org/abs/2511.09013)] [[code](https://github.com/Souig/UniMM-V2X)]
@@ -120,6 +120,11 @@ Note: {Related} denotes that it is not a pure collaborative perception paper but
 - **V2X-UniPool** (V2X-UniPool: Unifying Multimodal Perception and Knowledge Reasoning for Autonomous Driving) [[paper](https://arxiv.org/abs/2506.02580)] [[code](https://github.com/snowwhite1016/V2X-UniPool)]
 - **V2X-VLM** (V2X-VLM: End-to-End V2X Cooperative Autonomous Driving Through Large Vision-Language Models) [[paper](https://arxiv.org/abs/2408.09251)] [~~code~~]
 - **V2X-WAM** (V2X-WAM: A Cooperative World Action Model for End-to-End Autonomous Driving) [[paper](https://arxiv.org/abs/2609.37098)] [~~code~~]
+- **When2Go** (Route-Time Conflict Maps for Cooperative End-to-End Autonomous Driving) [[paper](https://arxiv.org/abs/2611.13494)] [~~code~~]
+
+### ICSE 2027
+
+- {Related} **CoSafe** (CoSafe: Cooperative Runtime Safety Assurance for Mixed-Traffic Autonomous Driving) [[paper](https://arxiv.org/abs/2611.06204)] [[code](https://github.com/Kiki2049/CoSafe)]
 
 ### CVPR 2026
 
@@ -178,6 +183,10 @@ Note: {Related} denotes that it is not a pure collaborative perception paper but
 ### ICME 2026
 
 - **DtP** (Defer to Plan: Adaptive Multi-Agent Fusion for End-to-End V2X Driving) [[paper](https://arxiv.org/abs/2607.19774)] [~~code~~]
+
+### AAMAS 2026
+
+- **CoopReflect** (CoopReflect: Towards Natural Language Communication for Cooperative Autonomous Driving via Multi-Agent Learning) [[paper](https://arxiv.org/abs/2505.18334)] [[code](https://github.com/cuijiaxun/talking-vehicles)] [[earlier version and review](https://openreview.net/forum?id=VYlfoA8I6A)]
 
 ### CVPR 2025
 
@@ -409,7 +418,6 @@ Note: {Real} denotes that the sensor data is obtained by real-world collection i
 - **M3CAD** (M3CAD: Towards Generic Cooperative Autonomous Driving Benchmark) [[paper](https://arxiv.org/abs/2505.06746)] [[code](https://github.com/zhumorui/M3CAD)] [[project](https://zhumorui.github.io/m3cad)]
 - **OPV2V-N** (RCDN: Towards Robust Camera-Insensitivity Collaborative Perception via Dynamic Feature-Based 3D Neural Modeling) [[paper](https://arxiv.org/abs/2405.16868)] [~~code~~] [~~project~~]
 - **SV2V-RSim** (SV2V-RSim: A Comprehensive Benchmark for Self-Selective V2V Cooperative Perception with Near-Realistic Data) [[paper](https://arxiv.org/abs/2609.32863)] [~~code~~] [~~project~~]
-- **TalkingVehiclesGym** (Towards Natural Language Communication for Cooperative Autonomous Driving via Self-Play) [[paper](https://arxiv.org/abs/2505.18334)] [[code](https://github.com/cuijiaxun/talking-vehicles)] [[project](https://talking-vehicles.github.io)]
 - **TruckV2X** (TruckV2X: A Truck-Centered Perception Dataset) [[paper](https://arxiv.org/abs/2507.09505)] [~~code~~] [[project](https://xietenghu1.github.io/TruckV2X)]
 - {Real} **UrbanV2X** (UrbanV2X: A Multisensory Vehicle-Infrastructure Dataset for Cooperative Navigation in Urban Areas) [[paper](https://arxiv.org/abs/2512.20224)] [[code](https://github.com/arclab-hku/Event_based_VO-VIO-SLAM)] [[project](https://polyu-taslab.github.io/UrbanV2X)]
 - **VehicleArena** (VehicleArena: A Realistic Urban Environment for Multi-Agent Driving) [[paper](https://arxiv.org/abs/2609.35916)] [~~code~~] [~~project~~]
@@ -425,6 +433,10 @@ Note: {Real} denotes that the sensor data is obtained by real-world collection i
 
 - {Real} **CooperScene** (CooperScene: Multi-Modal Cooperative Autonomy Benchmark with C-V2X Communication Characterization) [[paper](https://arxiv.org/abs/2606.31219)] [[code](https://github.com/UCR-CISL/CooperScene)] [[project](https://cisl.ucr.edu/CooperScene)]
 - **VIPS** (VIPS: Vehicle-Infrastructure Cooperative Planning Benchmark via Pseudo-Simulation) [[paper](https://arxiv.org/abs/2609.02462)] [[code](https://github.com/mickeykang16/VIPS)] [[project](https://vips2026.github.io)]
+
+### AAMAS 2026
+
+- **TalkingVehiclesGym** (CoopReflect: Towards Natural Language Communication for Cooperative Autonomous Driving via Multi-Agent Learning) [[paper](https://arxiv.org/abs/2505.18334)] [[code](https://github.com/cuijiaxun/talking-vehicles)] [[project](https://talking-vehicles.github.io)]
 
 ### CVPR 2025
 
