@@ -186,7 +186,7 @@ Note: {Related} denotes that it is not a pure collaborative perception paper but
 
 ### AAMAS 2026
 
-- **CoopReflect** (CoopReflect: Towards Natural Language Communication for Cooperative Autonomous Driving via Multi-Agent Learning) [[paper](https://arxiv.org/abs/2505.18334)] [[code](https://github.com/cuijiaxun/talking-vehicles)] [[earlier version and review](https://openreview.net/forum?id=VYlfoA8I6A)]
+- **CoopReflect** (CoopReflect: Towards Natural Language Communication for Cooperative Autonomous Driving via Multi-Agent Learning) [[paper](https://arxiv.org/abs/2505.18334)] [[code](https://github.com/cuijiaxun/talking-vehicles)]
 
 ### CVPR 2025
 
